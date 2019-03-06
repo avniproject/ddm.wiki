@@ -1,12 +1,13 @@
 # Reports
 
 - [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status---silt-removal)
+- [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki/Home/_edit#work-completion-status--working-hours)
 
 ## Work Completion Status - Silt Removal
 
 ### Criteria / Logic for data
 
-Data will be calculated for waterbody type ‘DAM’ in each district and the data will be from ‘Registration’, enrolment, ‘Record JCB details’, ‘Record Poclain details’, baseline survey and end-line survey.
+Data will be calculated for waterbody type **DAM** in each district and the data will be from `Registration`, `enrolment`, `Record JCB details`, `Record Poclain details`, `baseline survey` and `end-line survey`.
 
 ### Columns (along with logic for columns except the basic ones):
 
@@ -15,14 +16,37 @@ Data will be calculated for waterbody type ‘DAM’ in each district and the da
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
 |Estimated Amount of Silt|SUM of field `Amount of silt` (from the enrolment form) GROUP BY District|
-|Silt Excavated|SUM of the column “Quantity of silt removed” (from Record JBC details and ‘Record Poclain details’ from) GROUP BY District|
-|Percentage of Silt excavated|((Silt Excavated/ Estimated Amount of Silt) *100) GROUP BY District.|
+|Silt Excavated|SUM of the column `Quantity of silt removed` (from `Record JBC details` and `Record Poclain details` from) GROUP BY District|
+|Percentage of Silt excavated|((`Silt Excavated`/ `Estimated Amount of Silt`) *100) GROUP BY District.|
 |No of structures as per plan|Total No of water body in each district from registration form.|
-|No of structures Completed|No of structures for which end-line survey is complete in each district| 
-|No of Structure In Progress|No of structures for which base-line survey is complete but end line survey is not completed in each district|
-|No of structure pending|No of structures for which base-line survey is not completed in each district|
+|No of structures Completed|No of structures for which `end-line survey` is complete in each district| 
+|No of Structure In Progress|No of structures for which `base-line survey` is complete but end line survey is not completed in each district|
+|No of structure pending|No of structures for which `base-line survey` is not completed in each district|
 |Remarks|empty space|
 
 ### Filters
 
 Date range filter. (date range will be based on the column for eg. for ‘No of structure completed/In progress/Pending’ it will be calculated on the date of baseline and end line survey. For the column ‘Silt excavated’, it will be calculated on the date of for ‘record desilting data’ form etc.)
+
+
+## Work Completion Status – Working Hours
+
+### Criteria / Logic for data
+
+Data will be calculated for waterbody type **DAM** in each district and the data will be from `Registration`, `enrolment`, `Record JCB details`, `Record Poclain details`, and `End-line survey`.
+
+### Columns (along with logic for columns except the basic ones):
+
+|Column|Info|
+|:--------|-----|
+|District | Name of District|
+|NGO | Name of NGOs related to that district|
+|Amount of silt excavated|SUM of the column `Quantity of silt removed` (from Record JCB data and Record Poclain data from) GROUP BY District|
+|No of structures completed| Count of all the water-bodies for that end line survey form is filled|
+|Working hours of Backhoe Loaders|SUM of the column `Working Hours` (from Record JCB details from) GROUP BY District|
+|Working hours of Excavators|SUM of the column “Working Hours” (from Record Poclain detail from) GROUP BY District| 
+|Total working hours|Sum of the columns `Woking Hours of Backhoe loaders` and `Working hours of Excavators`|
+|Silt excavator per hours (Backhoe)|SUM of `quantity of silt removed` from `Record JCB details` encounter)/ (SUM of `Working hours` from `Record JCB details` |
+|Silt excavator per hour (Excavator) |SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Pocalin details`|
+|Remarks|empty space|
+
