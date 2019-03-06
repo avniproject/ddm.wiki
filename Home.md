@@ -9,6 +9,8 @@
 
 Data will be calculated for waterbody type **DAM** in each district and the data will be from `Registration`, `enrolment`, `Record JCB details`, `Record Poclain details`, `baseline survey` and `end-line survey`.
 
+**Title of Report in Metabase:** [Work Completion Status - Silt Removal](https://reporting.openchs.org/question/310)
+
 ### Columns (along with logic for columns except the basic ones):
 
 |Column|Info|
@@ -34,6 +36,8 @@ Date range filter. (date range will be based on the column for eg. for ‘No of 
 ### Criteria / Logic for data
 
 Data will be calculated for waterbody type **DAM** in each district and the data will be from `Registration`, `enrolment`, `Record JCB details`, `Record Poclain details`, and `End-line survey`.
+
+**Title of Report in Metabase:** [Work Completion Status – Working Hours](https://reporting.openchs.org/question/314)
 
 ### Columns (along with logic for columns except the basic ones):
 
