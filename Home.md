@@ -5,6 +5,12 @@
 - [Summary of Issues](https://github.com/OpenCHS/ddm/wiki/Home/#summary-of-issues)
 - [Machine working hours - Detailed log](https://github.com/OpenCHS/ddm/wiki/Home/#machine-working-hours---detailed-log)
 
+### Units used in the Reports: ### 
+
+* Silt Quantity - Cubic Meter
+* Land measurement - 
+
+
 ## Work Completion Status - Silt Removal
 
 ### Criteria / Logic for data
@@ -19,7 +25,7 @@ Data will be calculated for waterbody type **DAM** (As silt removal would be don
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
-|Estimated Amount of Silt|SUM of field `Amount of silt` (from the enrolment form) GROUP BY District|
+|Estimated Amount of Silt|Total estimated silt including all the DAM|
 |Silt Excavated|SUM of the column `Quantity of silt removed` (from `Record JBC details` and `Record Poclain details` from) GROUP BY District|
 |Percentage of Silt excavated|((`Silt Excavated`/ `Estimated Amount of Silt`) *100) GROUP BY District.|
 |No of structures as per plan|Total No of water body in each district from registration form.|
