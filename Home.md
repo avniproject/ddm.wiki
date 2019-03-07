@@ -3,6 +3,7 @@
 - [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status---silt-removal)
 - [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status--working-hours)
 - [Summary of Issues](https://github.com/OpenCHS/ddm/wiki/Home/#summary-of-issues)
+- [Machine working hours - Detailed log](https://github.com/OpenCHS/ddm/wiki/Home/#machine-working-hours---detailed-log)
 
 ## Work Completion Status - Silt Removal
 
@@ -70,11 +71,35 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
-|Issus Identified|List of issues group by name of Issues|
+|Issus Identified|List of `issues` group by name of Issues|
 |Number of instances |Count of how many times that issue has been reported in that district|
 |Responsibility|empty space|
 |Possible Resolution|empty space|
 |Expected timeline |empty space|
+|Remarks|empty space|
+
+
+## Machine working hours - Detailed log
+
+### Criteria / Logic for data
+
+ The data needs to be pulled from `JCB details form` and `Poclain detail form`.
+
+**Title of Report in Metabase:** [Machine working hours - Detailed log](https://reporting.openchs.org/question/316)
+
+### Columns (along with logic for columns except the basic ones):
+
+|Column|Info|
+|:--------|-----|
+|District | Name of District|
+|NGO | Name of NGOs related to that district|
+|No of Backhoe Loaders deployed| COUNT number of DISTINCT `Registration number` from `Record JCB detail` encounter GROUP BY  District|
+|Working hours of backhoe loaders|SUM of working hours from `Record JCB details` encounter GROUP BY District|
+|Total silt excavated Backhoe|SUM of `quantity of silt removed` from `Record JCB details`|
+|Number of excavators deployed|COUNT number of DISTINCT `Registration number` from `Record Poclain detail` encounter GROUP BY  District|
+|Working hours of excavators|SUM of `working hours` from `Record Poclain detail` encounter GROUP BY District|
+|Total silt excavated (Excavators)|SUM of `quantity of silt removed` from `Record Poclain details`|
+|Silt excavated per hours (Excavators)|(SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Pocalin details`) |
 |Remarks|empty space|
 
 
