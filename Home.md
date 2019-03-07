@@ -23,7 +23,7 @@ Data will be calculated for waterbody type **DAM** (As silt removal would be don
 
 ### Columns (along with logic for columns except the basic ones):
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
@@ -33,7 +33,7 @@ Data will be calculated for waterbody type **DAM** (As silt removal would be don
 |No of structures as per plan|Total No of water bodies in each district|
 |No of structures Completed|Number of structures for which `end-line survey` is sone in each district| 
 |No of Structure In Progress|Number of structures for which `base-line survey` is complete but end line survey is not completed in each district|doneNo of structure pending|Number of structures for which `base-line survey` is not done in each district|
-|Remarks|empty space|
+|Remarks|Empty space (This is for user to put the comment once report is downloaded)|
 
 ### Filters
 
@@ -50,7 +50,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 
 ### Columns (along with logic for columns except the basic ones):
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
@@ -74,7 +74,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 
 ### Columns (along with logic for columns except the basic ones):
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
@@ -97,7 +97,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 
 ### Columns (along with logic for columns except the basic ones):
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
