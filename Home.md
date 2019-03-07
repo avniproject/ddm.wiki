@@ -8,7 +8,9 @@
 ### Units used in the Reports: ### 
 
 * Silt Quantity - Cubic Meter
-* Land measurement - 
+* Land measurement - Acre
+* Work Done - Cubic Meter
+* 
 
 
 ## Work Completion Status - Silt Removal
