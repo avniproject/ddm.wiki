@@ -68,7 +68,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 
 ### Criteria / Logic for data
 
- Data will be calculated from the encounter `Record Issues`.
+ This report will have a summary of all the issues reported from the field. Data will be taken from the `Record Issues` form.
 
 **Title of Report in Metabase:** [Summary of Issues](https://reporting.openchs.org/question/315)
 
@@ -78,13 +78,13 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
-|Issus Identified|List of `issues` group by name of Issues|
+|Issus Identified|Coded List of `issues`|
 |Number of instances |Count of how many times that issue has been reported in that district|
 |Details of the Issue|empty space|
 |Responsibility|empty space|
 |Possible Resolution|empty space|
 |Expected timeline |empty space|
-|Remarks|empty space|
+|Remarks|Empty space (This is for user to put the comment once report is downloaded)|
 
 
 ## Machine working hours - Detailed log
@@ -108,7 +108,4 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Working hours of excavators|SUM of `working hours` from `Record Poclain detail` encounter GROUP BY District|
 |Total silt excavated (Excavators)|SUM of `quantity of silt removed` from `Record Poclain details`|
 |Silt excavated per hours (Excavators)|(SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Pocalin details`) |
-|Remarks|empty space|
-
-
-
+|Remarks|Empty space (This is for the user to put the comment once report is downloaded)|
