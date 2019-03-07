@@ -25,13 +25,12 @@ Data will be calculated for waterbody type **DAM** (As silt removal would be don
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
-|Estimated Amount of Silt|Total estimated silt including all the DAM|
-|Silt Excavated|SUM of the column `Quantity of silt removed` (from `Record JBC details` and `Record Poclain details` from) GROUP BY District|
-|Percentage of Silt excavated|((`Silt Excavated`/ `Estimated Amount of Silt`) *100) GROUP BY District.|
-|No of structures as per plan|Total No of water body in each district from registration form.|
-|No of structures Completed|No of structures for which `end-line survey` is complete in each district| 
-|No of Structure In Progress|No of structures for which `base-line survey` is complete but end line survey is not completed in each district|
-|No of structure pending|No of structures for which `base-line survey` is not completed in each district|
+|Estimated Amount of Silt|Total estimated silt for all the water bodies in all the districts that is there in enrolment of each water body|
+|Silt Excavated|Total silt removed from every waterbody in all the districts (from `Record JBC details` and `Record Poclain details` from)|
+|Percentage of Silt excavated|((`Silt Excavated`/ `Estimated Amount of Silt`) *100) |
+|No of structures as per plan|Total No of water bodies in each district|
+|No of structures Completed|Number of structures for which `end-line survey` is sone in each district| 
+|No of Structure In Progress|Number of structures for which `base-line survey` is complete but end line survey is not completed in each district|doneNo of structure pending|Number of structures for which `base-line survey` is not done in each district|
 |Remarks|empty space|
 
 ### Filters
