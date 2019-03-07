@@ -73,6 +73,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |NGO | Name of NGOs related to that district|
 |Issus Identified|List of `issues` group by name of Issues|
 |Number of instances |Count of how many times that issue has been reported in that district|
+|Details of the Issue|empty space|
 |Responsibility|empty space|
 |Possible Resolution|empty space|
 |Expected timeline |empty space|
