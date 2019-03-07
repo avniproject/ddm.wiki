@@ -9,7 +9,7 @@
 
 ### Criteria / Logic for data
 
-Data will be calculated for waterbody type **DAM** in each district and the data will be from `Registration`, `enrolment`, `Record JCB details`, `Record Poclain details`, `baseline survey` and `end-line survey`.
+Data will be calculated for waterbody type **DAM** (As silt removal would be done for DAM only) in each district and the data will be taken from `Registration`, `Enrolment`, `Record JCB details`, `Record Poclain details`, `baseline survey` and `end-line survey`.
 
 **Title of Report in Metabase:** [Work Completion Status - Silt Removal](https://reporting.openchs.org/question/310)
 
