@@ -2,6 +2,7 @@
 
 - [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status---silt-removal)
 - [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status--working-hours)
+- [Expected timeline](https://github.com/OpenCHS/ddm/wiki/Home/#summary-of-issues)
 
 ## Work Completion Status - Silt Removal
 
@@ -53,4 +54,28 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Silt excavator per hours (Backhoe)|SUM of `quantity of silt removed` from `Record JCB details` encounter)/ (SUM of `Working hours` from `Record JCB details` |
 |Silt excavator per hour (Excavator) |SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Pocalin details`|
 |Remarks|empty space|
+
+
+## Summary of Issues
+
+### Criteria / Logic for data
+
+ Data will be calculated from the encounter `Record Issues`.
+
+**Title of Report in Metabase:** [Summary of Issues](https://reporting.openchs.org/question/315)
+
+### Columns (along with logic for columns except the basic ones):
+
+|Column|Info|
+|:--------|-----|
+|District | Name of District|
+|NGO | Name of NGOs related to that district|
+|Issus Identified|List of issues group by name of Issues|
+|Number of instances |Count of how many times that issue has been reported in that district|
+|Responsibility|empty space|
+|Possible Resolution|empty space|
+|Expected timeline |empty space|
+|Remarks|empty space|
+
+
 
