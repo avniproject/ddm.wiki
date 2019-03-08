@@ -117,3 +117,24 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 
 
 ## Work Completion Status – Beneficiaries
+
+### Criteria / Logic for data
+
+ This report gives the information about the beneficiaries that are getting benefits from the waterbodies in each district. And what benefits they are getting by the program.
+
+**Title of Report in Metabase:** [Work Completion Status – Beneficiaries](https://reporting.openchs.org/question/313)
+
+### Columns (along with logic for columns except for the basic ones) : 
+
+|Column|Description|
+|:--------|-----|
+|District | Name of District|
+|NGO | Name of NGOs related to that district|
+|Amount of silt Excavated | SUM of ‘ quantity of silt removed’ from Record JCB details and Record Poclain details|
+|Number of Farmers benefited | Count Distinct Number of farmers based on Mobile Number from “Add beneficiary data”|
+|Number of small and marginal farmers | Count Distinct Number of farmers with the “land holding” less than or equal to 5 acres from ‘Add beneficiary data’ form.|
+|Number of Large Farmers | Count Distinct Number of farmers with the “land holding” greater than 5 acres from ‘Add beneficiary data’.|
+|Area Covered with Silt | SUM of answer for question ‘Area covered by silt’ from ‘Add beneficiary data’ from.|
+|Average silt per farmer | (Amount of silt excavated) / (No. of Farmers benefited).|
+|Average Silt per Acre of Land | (Amount of silt excavated) / (Area covered with silt) |
+|Remarks | Empty column|
