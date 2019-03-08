@@ -4,11 +4,11 @@
 
 **2.** [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki#work-completion-status--working-hours)
 
-**3.** [Summary of Issues](https://github.com/OpenCHS/ddm/wiki/Home/#summary-of-issues)
+**3.** [Summary of Issues](https://github.com/OpenCHS/ddm/wiki#summary-of-issues)
 
-**4.** [Machine working hours - Detailed log](https://github.com/OpenCHS/ddm/wiki/Home/#machine-working-hours---detailed-log)
+**4.** [Machine working hours - Detailed log](https://github.com/OpenCHS/ddm/wiki#machine-working-hours---detailed-log)
 
-**5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki/Home/#Work-Completion-Status---Beneficiaries)
+**5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki#Work-Completion-Status---Beneficiaries)
 
 ### Units used in the Reports: ### 
 
