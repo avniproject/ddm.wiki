@@ -8,6 +8,7 @@
 
 **4.** [Machine working hours - Detailed log](https://github.com/OpenCHS/ddm/wiki/Home/#machine-working-hours---detailed-log)
 
+**5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki/Home/#Work-Completion-Status---Beneficiaries)
 
 ### Units used in the Reports: ### 
 
@@ -113,3 +114,6 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Total silt excavated (Excavators)|SUM of `quantity of silt removed` from `Record Poclain details`|
 |Silt excavated per hours (Excavators)|(SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Pocalin details`) |
 |Remarks|Empty space (This is for the user to put the comment once report is downloaded)|
+
+
+## 5. Work Completion Status – Beneficiaries
