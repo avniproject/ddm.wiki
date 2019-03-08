@@ -1,6 +1,6 @@
 # Reports
 
-**1.** [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki#1.-work-completion-status---silt-removal)
+**1.** [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki#work-completion-status---silt-removal)
 
 **2.** [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki#work-completion-status--working-hours)
 
@@ -18,7 +18,7 @@
 * 
 
 
-## 1. Work Completion Status - Silt Removal
+## Work Completion Status - Silt Removal
 
 ### Criteria / Logic for data
 
@@ -45,7 +45,7 @@ Data will be calculated for waterbody type **DAM** (As silt removal would be don
 Date range filter. (date range will be based on the column for eg. for ‘No of structure completed/In progress/Pending’ it will be calculated on the date of baseline and end line survey. For the column ‘Silt excavated’, it will be calculated on the date of for ‘record desilting data’ form etc.)
 
 
-## 2. Work Completion Status – Working Hours
+## Work Completion Status – Working Hours
 
 ### Criteria / Logic for data
 
@@ -69,7 +69,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Remarks|empty space|
 
 
-## 3. Summary of Issues
+## Summary of Issues
 
 ### Criteria / Logic for data
 
@@ -92,7 +92,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Remarks|Empty space (This is for user to put the comment once report is downloaded)|
 
 
-## 4. Machine working hours - Detailed log
+## Machine working hours - Detailed log
 
 ### Criteria / Logic for data
 
@@ -116,4 +116,4 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Remarks|Empty space (This is for the user to put the comment once report is downloaded)|
 
 
-## 5. Work Completion Status – Beneficiaries
+## Work Completion Status – Beneficiaries
