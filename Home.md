@@ -18,7 +18,7 @@
 * 
 
 
-## 1. Work Completion Status - Silt Removal
+## Work Completion Status - Silt Removal
 
 ### Criteria / Logic for data
 
