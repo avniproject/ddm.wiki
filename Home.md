@@ -1,8 +1,8 @@
 # Reports
 
-**1.** [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status---silt-removal)
+**1.** [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki/#work-completion-status---silt-removal)
 
-**2.** [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status--working-hours)
+**2.** [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki/#work-completion-status--working-hours)
 
 **3.** [Summary of Issues](https://github.com/OpenCHS/ddm/wiki/Home/#summary-of-issues)
 
