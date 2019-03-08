@@ -17,7 +17,7 @@
 * 
 
 
-## Work Completion Status - Silt Removal
+## 1. Work Completion Status - Silt Removal
 
 ### Criteria / Logic for data
 
@@ -44,7 +44,7 @@ Data will be calculated for waterbody type **DAM** (As silt removal would be don
 Date range filter. (date range will be based on the column for eg. for ‘No of structure completed/In progress/Pending’ it will be calculated on the date of baseline and end line survey. For the column ‘Silt excavated’, it will be calculated on the date of for ‘record desilting data’ form etc.)
 
 
-## Work Completion Status – Working Hours
+## 2. Work Completion Status – Working Hours
 
 ### Criteria / Logic for data
 
@@ -68,11 +68,11 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Remarks|empty space|
 
 
-## Summary of Issues
+## 3. Summary of Issues
 
 ### Criteria / Logic for data
 
- This report will have a summary of all the issues reported from the field. Data will be taken from the `Record Issues` form.
+ This report will have a summary of all the issues reported from the field. Data will be taken from the `Record Issues` form. How many times the issue has been reported in each district.
 
 **Title of Report in Metabase:** [Summary of Issues](https://reporting.openchs.org/question/315)
 
@@ -82,7 +82,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
-|Issus Identified|Coded List of `issues`|
+|Issus Identified|List of `issues`|
 |Number of instances |Count of how many times that issue has been reported in that district|
 |Details of the Issue|empty space|
 |Responsibility|empty space|
@@ -91,7 +91,7 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |Remarks|Empty space (This is for user to put the comment once report is downloaded)|
 
 
-## Machine working hours - Detailed log
+## 4. Machine working hours - Detailed log
 
 ### Criteria / Logic for data
 
