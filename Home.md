@@ -1,9 +1,13 @@
 # Reports
 
-**2.** [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status---silt-removal)
+**1.** [Work Completion Status - Silt Removal](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status---silt-removal)
+
 **2.** [Work Completion Status – Working Hours](https://github.com/OpenCHS/ddm/wiki/Home/#work-completion-status--working-hours)
+
 **3.** [Summary of Issues](https://github.com/OpenCHS/ddm/wiki/Home/#summary-of-issues)
+
 **4.** [Machine working hours - Detailed log](https://github.com/OpenCHS/ddm/wiki/Home/#machine-working-hours---detailed-log)
+
 
 ### Units used in the Reports: ### 
 
