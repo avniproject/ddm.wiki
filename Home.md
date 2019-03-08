@@ -15,14 +15,13 @@
 * Silt Quantity - Cubic Meter
 * Land measurement - Acre
 * Work Done - Cubic Meter
-* 
 
 
 ## Work Completion Status - Silt Removal
 
 ### Criteria / Logic for data
 
-Data will be calculated for waterbody type **DAM** (As silt removal would be done for DAM only) in each district and the data will be taken from `Registration`, `Enrolment`, `Record JCB details`, `Record Poclain details`, `baseline survey` and `end-line survey`.
+Data will be calculated for waterbodies in each district and the data will be taken from `Registration`, `Enrolment`, `Record JCB details`, `Record Poclain details`, `baseline survey` and `end-line survey`.
 
 **Title of Report in Metabase:** [Work Completion Status - Silt Removal](https://reporting.openchs.org/question/310)
 
@@ -49,7 +48,7 @@ Date range filter. (date range will be based on the column for eg. for ‘No of 
 
 ### Criteria / Logic for data
 
-Data will be calculated for waterbody type **DAM** in each district and the data will be from `Registration`, `enrolment`, `Record JCB details`, `Record Poclain details`, and `End-line survey`.
+Data for this report will be taken from the encounters –Record JCB details, record Poclain details and end line survey.  From this report user will get the information about how much work has been performed in each district
 
 **Title of Report in Metabase:** [Work Completion Status – Working Hours](https://reporting.openchs.org/question/314)
 
@@ -59,10 +58,10 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
-|Amount of silt excavated|SUM of the column `Quantity of silt removed` (from Record JCB data and Record Poclain data from) GROUP BY District|
-|No of structures completed| Count of all the water-bodies for that end line survey form is filled|
-|Working hours of Backhoe Loaders|SUM of the column `Working Hours` (from Record JCB details from) GROUP BY District|
-|Working hours of Excavators|SUM of the column “Working Hours” (from Record Poclain detail from) GROUP BY District| 
+|Amount of silt excavated|Total how much silt is being excavated from the waterbodies in each district|
+|No of structures completed| For how many waterbodies, the work has been completed i.e. the end line survey form has been filled|
+|Working hours of Backhoe Loaders|In each district, for how many hours the JCBs have worked|
+|Working hours of Excavators|In each district, for how many hours the Poclain have worked| 
 |Total working hours|Sum of the columns `Woking Hours of Backhoe loaders` and `Working hours of Excavators`|
 |Silt excavator per hours (Backhoe)|SUM of `quantity of silt removed` from `Record JCB details` encounter)/ (SUM of `Working hours` from `Record JCB details` |
 |Silt excavator per hour (Excavator) |SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Pocalin details`|
@@ -106,11 +105,11 @@ Data will be calculated for waterbody type **DAM** in each district and the data
 |:--------|-----|
 |District | Name of District|
 |NGO | Name of NGOs related to that district|
-|No of Backhoe Loaders deployed| COUNT number of DISTINCT `Registration number` from `Record JCB detail` encounter GROUP BY  District|
-|Working hours of backhoe loaders|SUM of working hours from `Record JCB details` encounter GROUP BY District|
-|Total silt excavated Backhoe|SUM of `quantity of silt removed` from `Record JCB details`|
-|Number of excavators deployed|COUNT number of DISTINCT `Registration number` from `Record Poclain detail` encounter GROUP BY  District|
-|Working hours of excavators|SUM of `working hours` from `Record Poclain detail` encounter GROUP BY District|
+|No of Backhoe Loaders deployed| Number of backhoe (JCB) working on field. Based on registration number the vehicle is being counted|
+|Working hours of backhoe loaders|In each district, for how many hours the JCBs have worked|
+|Total silt excavated Backhoe|Total of `quantity of silt removed` from `Record JCB details`|
+|Number of excavators deployed|Number of excavator (Poclain) working on field. Based on registration number the vehicle is being counted|
+|Working hours of excavators|In each district, for how many hours the Poclain have worked|
 |Total silt excavated (Excavators)|SUM of `quantity of silt removed` from `Record Poclain details`|
 |Silt excavated per hours (Excavators)|(SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Pocalin details`) |
 |Remarks|Empty space (This is for the user to put the comment once report is downloaded)|
