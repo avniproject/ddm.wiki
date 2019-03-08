@@ -8,7 +8,7 @@
 
 **4.** [Machine working hours - Detailed log](https://github.com/OpenCHS/ddm/wiki#machine-working-hours---detailed-log)
 
-**5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki#Work-Completion-Status---Beneficiaries)
+**5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki#work-completion-status---beneficiaries)
 
 ### Units used in the Reports: ### 
 
