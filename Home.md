@@ -19,13 +19,13 @@
 
 ## Work Completion Status - Silt Removal
 
-### Criteria / Logic for data
+**Criteria / Logic for data:**
 
 Data will be calculated for waterbodies in each district and the data will be taken from `Registration`, `Enrolment`, `Record JCB details`, `Record Poclain details`, `baseline survey` and `end-line survey`.
 
 **Title of Report in Metabase:** [Work Completion Status - Silt Removal](https://reporting.openchs.org/question/310)
 
-### Columns (along with logic for columns except the basic ones):
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
@@ -39,20 +39,16 @@ Data will be calculated for waterbodies in each district and the data will be ta
 |No of Structure In Progress|Number of structures for which `base-line survey` is complete but end line survey is not completed in each district|doneNo of structure pending|Number of structures for which `base-line survey` is not done in each district|
 |Remarks|Empty space (This is for user to put the comment once report is downloaded)|
 
-### Filters
-
-Date range filter. (date range will be based on the column for eg. for ‘No of structure completed/In progress/Pending’ it will be calculated on the date of baseline and end line survey. For the column ‘Silt excavated’, it will be calculated on the date of for ‘record desilting data’ form etc.)
+**Filters:** Date range filter. (date range will be based on the column for eg. for ‘No of structure completed/In progress/Pending’ it will be calculated on the date of baseline and end line survey. For the column ‘Silt excavated’, it will be calculated on the date of for ‘record desilting data’ form etc.)
 
 
 ## Work Completion Status – Working Hours
 
-### Criteria / Logic for data
-
-Data for this report will be taken from the encounters –Record JCB details, record Poclain details and end line survey.  From this report user will get the information about how much work has been performed in each district
+**Criteria / Logic for data:** Data for this report will be taken from the encounters –Record JCB details, record Poclain details and end line survey.  From this report user will get the information about how much work has been performed in each district
 
 **Title of Report in Metabase:** [Work Completion Status – Working Hours](https://reporting.openchs.org/question/314)
 
-### Columns (along with logic for columns except the basic ones):
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
@@ -70,13 +66,11 @@ Data for this report will be taken from the encounters –Record JCB details, re
 
 ## Summary of Issues
 
-### Criteria / Logic for data
-
- This report will have a summary of all the issues reported from the field. Data will be taken from the `Record Issues` form. How many times the issue has been reported in each district.
+**Criteria / Logic for data:** This report will have a summary of all the issues reported from the field. Data will be taken from the `Record Issues` form. How many times the issue has been reported in each district.
 
 **Title of Report in Metabase:** [Summary of Issues](https://reporting.openchs.org/question/315)
 
-### Columns (along with logic for columns except the basic ones):
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
@@ -93,13 +87,11 @@ Data for this report will be taken from the encounters –Record JCB details, re
 
 ## Machine working hours - Detailed log
 
-### Criteria / Logic for data
-
- The data needs to be pulled from `JCB details form` and `Poclain detail form`.
+**Criteria / Logic for data:** The data needs to be pulled from `JCB details form` and `Poclain detail form`.
 
 **Title of Report in Metabase:** [Machine working hours - Detailed log](https://reporting.openchs.org/question/316)
 
-### Columns (along with logic for columns except the basic ones):
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|-----|
@@ -117,13 +109,13 @@ Data for this report will be taken from the encounters –Record JCB details, re
 
 ## Work Completion Status – Beneficiaries
 
-### Criteria / Logic for data
+**Criteria / Logic for data:**
 
  This report gives the information about the beneficiaries that are getting benefits from the waterbodies in each district. And what benefits they are getting by the program.
 
 **Title of Report in Metabase:** [Work Completion Status – Beneficiaries](https://reporting.openchs.org/question/313)
 
-### Columns (along with logic for columns except for the basic ones) : 
+**Columns (along with logic for columns except for the basic ones):** 
 
 |Column|Description|
 |:--------|-----|
