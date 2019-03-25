@@ -153,6 +153,21 @@ Data will be calculated for waterbodies in each district and the data will be ta
 
 ## User with Waterbodies
 
+**Criteria / Logic for data:**
+
+ The report has the list of username and the waterbodies assigned to that username.
+
+**Title of Report in Metabase:** [User with water bodies](https://reporting.openchs.org/question/333)
+
+**Column with logic for columns except for the basic ones):** 
+
+|Column|Description|
+|:--------|-----|
+|Username|username for the user to login to the application|
+|Created date|Date when the user is created in the database|
+|District | Name of District|
+|Waterbodies|Name of waterbodies attached to that user|
+
 ## Form Extract
 
 **Name of Collection** - [Form Extracts](https://reporting.openchs.org/collection/93)
