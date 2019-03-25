@@ -10,6 +10,8 @@
 
 **5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki#work-completion-status---beneficiaries)
 
+**6.** [Form Extract](https://github.com/OpenCHS/ddm/wiki/Home/_edit#form-extract)
+
 ### Units used in the Reports: ### 
 
 * Silt Quantity - Cubic Meter
@@ -129,3 +131,18 @@ Data will be calculated for waterbodies in each district and the data will be ta
 |Average silt per farmer | (Amount of silt excavated) / (No. of Farmers benefited).|
 |Average Silt per Acre of Land | (Amount of silt excavated) / (Area covered with silt) |
 |Remarks | Empty column|
+
+
+## Form Extract
+
+**Name of Collection** - [Form Extracts](https://reporting.openchs.org/collection/93)
+
+This is the collection of all the raw data collected in each form.
+1. Baseline Survey
+2. DDM Enrolment
+3. DDM JCB Details
+4. DDM Record Issues
+5. DDM Waterbodies
+6. Endline Survey
+7. Record Beneficiary Data
+8. Record Poclain Details
