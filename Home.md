@@ -10,7 +10,11 @@
 
 **5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki#work-completion-status---beneficiaries)
 
-**6.** [Form Extract](https://github.com/OpenCHS/ddm/wiki/Home/_edit#form-extract)
+**6.** District Waterbody Count
+
+**7.** Users with Waterbodies
+
+**8.** [Form Extract](https://github.com/OpenCHS/ddm/wiki/Home/_edit#form-extract)
 
 ### Units used in the Reports: ### 
 
@@ -132,6 +136,9 @@ Data will be calculated for waterbodies in each district and the data will be ta
 |Average Silt per Acre of Land | (Amount of silt excavated) / (Area covered with silt) |
 |Remarks | Empty column|
 
+### 6. District Waterbody Count
+
+### 7. User with Waterbodies
 
 ## Form Extract
 
