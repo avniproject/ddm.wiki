@@ -12,7 +12,7 @@
 
 **6.** District Waterbody Count
 
-**7.** Users with Waterbodies
+**7.** [Users with Waterbodies](https://github.com/OpenCHS/ddm/wiki#7-user-with-waterbodies)
 
 **8.** [Form Extract](https://github.com/OpenCHS/ddm/wiki/Home/_edit#form-extract)
 
@@ -136,9 +136,9 @@ Data will be calculated for waterbodies in each district and the data will be ta
 |Average Silt per Acre of Land | (Amount of silt excavated) / (Area covered with silt) |
 |Remarks | Empty column|
 
-### 6. District Waterbody Count
+## District Waterbody Count
 
-### 7. User with Waterbodies
+## User with Waterbodies
 
 ## Form Extract
 
