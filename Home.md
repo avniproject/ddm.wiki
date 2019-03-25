@@ -10,7 +10,7 @@
 
 **5.** [Work Completion Status – Beneficiaries](https://github.com/OpenCHS/ddm/wiki#work-completion-status---beneficiaries)
 
-**6.** District Waterbody Count
+**6.** [District Waterbody Count](https://github.com/OpenCHS/ddm/wiki#district-waterbody-count)
 
 **7.** [Users with Waterbodies](https://github.com/OpenCHS/ddm/wiki#7-user-with-waterbodies)
 
