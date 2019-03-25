@@ -138,6 +138,19 @@ Data will be calculated for waterbodies in each district and the data will be ta
 
 ## District Waterbody Count
 
+**Criteria / Logic for data:**
+
+ This report is having the list of District with the count of waterbodies present in that district.
+
+**Title of Report in Metabase:** [District Waterbody Count](https://reporting.openchs.org/question/334)
+
+**Columns (along with logic for columns except for the basic ones):** 
+
+|Column|Description|
+|:--------|-----|
+|District | Name of District|
+|Total waterbodies|Number of waterbodies in the particular district|
+
 ## User with Waterbodies
 
 ## Form Extract
