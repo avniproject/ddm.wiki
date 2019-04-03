@@ -16,6 +16,8 @@
 
 **8.** [Form Extract](https://github.com/OpenCHS/ddm/wiki/Home/_edit#form-extract)
 
+**9.** [DDM Waterbody parameters report](https://github.com/OpenCHS/ddm/wiki/Home/#ddm-waterbody-parameters-report)
+
 ### Units used in the Reports: ### 
 
 * Silt Quantity - Cubic Meter
@@ -181,3 +183,39 @@ This is the collection of all the raw data collected in each form.
 6. Endline Survey
 7. Record Beneficiary Data
 8. Record Poclain Details
+
+## DDM Waterbody parameters report
+
+**Criteria / Logic for data:**
+
+ This report gives the information about the different parameters of each waterbodies.
+
+**Title of Report in Metabase:** [DDM Waterbody parameters report](https://reporting.openchs.org/question/350)
+
+**Columns (along with logic for columns except for the basic ones):** 
+
+|Column|Description|
+|:--------|-----|
+|Waterbody | Name of Waterbody|
+|Estimated amount of Silt|Total estimated silt for all the water bodies in all the districts that is there in enrolment of each water body|
+|Quanity of Silt Excavated|SUM of ‘ quantity of silt removed’ from Record JCB details and Record Poclain details|
+|Percentage of Silt excavated|((`Silt Excavated`/ `Estimated Amount of Silt`) *100) |
+|Total Working Hours (JCB and Poclain)|Sum of the columns `Woking Hours of JCB` and `Working hours of Poclain`|
+|Total Diesel Consumed (JCB and Poclain)| Sum of the columns `Diesel input quantity of JCB` and `Diesel input quantity of Poclain`| 
+|No. of JCB Deployed|Number of JCB working on field. Based on registration number the vehicle is being counted|
+|Working hours of JCB|For how many hours the JCBs have worked|
+|Total Silt Excavated (JCB)|Total of `quantity of silt removed` from `Record JCB details`|
+|Silt Excavated per Hour (JCB)|(SUM of `quantity of silt removed` from `Record JCB details` encounter)/ (SUM of `Working hours` from `Record JCB details`) |
+|Diesel Consumed (JCB)|`Diesel input quantity of JCB`|
+|No. of Poclain Deployed|Number of Poclain working on field. Based on registration number the vehicle is being counted|
+|Working hours of Poclain|For how many hours the Poclain have worked|
+|Total Silt Excavated (Poclain)|Total of `quantity of silt removed` from `Record Poclain details`|
+|Silt Excavated per Hour (Poclain)|(SUM of `quantity of silt removed` from `Record Poclain details` encounter)/ (SUM of `Working hours` from `Record Poclain details`) |
+|Diesel Consumed (Poclain)|`Diesel input quantity of Poclain`|
+|No. of farmers benefitted|Count Distinct Number of farmers based on Mobile Number from “Add beneficiary data”|
+|No. of Small and Marginal Farmers|Count Distinct Number of farmers with the “land holding” less than or equal to 5 acres from ‘Add beneficiary data’ form.|
+|No. of Large Farmers|Count Distinct Number of farmers with the “land holding” greater than 5 acres from ‘Add beneficiary data’.|
+|Area covered with Silt|SUM of answer for question ‘Area covered by silt’ from ‘Add beneficiary data’ from.|
+|Average Silt per Farmer|(Amount of silt excavated) / (No. of Farmers benefited).|
+|Average Silt per Acre of Land|(Amount of silt excavated) / (Area covered with silt) |
+|No. of Villages Impacted|Count Distinct Number of Villages from “Add beneficiary data”|
